@@ -18,7 +18,7 @@
 - 🎓 Ingénieure en formation à l'**ENSET Mohammedia** (filière GLSID, 2024 – 2027)
 - 🔭 Passionnée par le développement web, les architectures distribuées et l'intelligence artificielle
 - 🏗️ Je conçois des applications **microservices**, **fullstack** et **IA** (RAG, vision par ordinateur)
-- 🔎 À la recherche d'un **stage PFE de 6 mois** (début 2027) — Maroc ou France
+- 🔎 À la recherche d'un **stage PFE de 6 mois** (début 2027)
 - 🌍 Langues : arabe (maternelle), français (courant), anglais (B2)
 
 ---
