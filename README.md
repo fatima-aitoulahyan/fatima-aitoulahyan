@@ -53,6 +53,7 @@
 
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=yolo&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![CNN](https://img.shields.io/badge/CNN%20%2F%20Deep%20Learning-8A2BE2?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
@@ -96,22 +97,6 @@
 - ☕ Oracle Certified Professional — Java SE 17 Developer
 - 🟧 AWS Cloud Practitioner Essentials
 - 📊 DataCamp — Associate AI Engineer for Developers
-
----
-
-## 💼 Expérience
-
-**Stagiaire développeuse full-stack — Pratisoft, Casablanca** (été 2025)
-Module de sécurisation des prescriptions médicales (AngularJS, Django, PostgreSQL).
-
----
-
-## 📊 Statistiques GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fatima-aitoulahyan&show_icons=true&theme=default&hide_border=true" alt="Statistiques GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatima-aitoulahyan&layout=compact&hide_border=true" alt="Langages les plus utilisés">
-</p>
 
 ---
 
